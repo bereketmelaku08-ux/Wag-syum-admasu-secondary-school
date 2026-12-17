@@ -1,0 +1,1 @@
+# Wag-syum-admasu-secondary-school
